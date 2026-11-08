@@ -5,6 +5,14 @@ date: 2026-11-06T18:00:00.000Z
 
 description: "How I connected my personal Telegram account to Claude through a self-hosted MCP server, and the security decisions that make it something I am comfortable leaving on 24/7."
 
+header:
+  image: "/articles/2026-11-06_giving-claude-the-keys-to-my-telegram/images/header.jpg"
+  alt: "Macro close-up of white flower petals"
+
+image: "/articles/2026-11-06_giving-claude-the-keys-to-my-telegram/images/header.jpg"
+images:
+ - "/articles/2026-11-06_giving-claude-the-keys-to-my-telegram/images/header.jpg"
+
 ---
 
 As software engineers, we have spent the last couple of years teaching AI assistants to read our code, our documents and our inboxes. Yet one of the places where a big part of my life actually happens remained completely out of reach: Telegram. Family groups, friends scattered across three continents, a few communities I follow, and more unread messages than I would like to admit.
