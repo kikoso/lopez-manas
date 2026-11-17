@@ -23,7 +23,7 @@ images:
 
 ---
 
-A few weeks ago, on a Friday morning, I was looking for someone who could install a Japanese toilet in our flat in Munich. In Germany they are called Dusch-WC, and fitting one in a rented flat is not trivial: the cistern is hidden in the wall, and mine has no water connection prepared for it. I was working with Claude, so I asked it to find plumbers in the city and email them asking whether they do this kind of installation.
+A few weeks ago, on a Friday morning, I was looking for someone who could install a Japanese toilet in our flat. In Germany they are called Dusch-WC, and fitting one in a rented flat is not trivial: the cistern is hidden in the wall, and mine has no water connection prepared for it. I was working with Claude, so I asked it to find plumbers in the city and email them asking whether they do this kind of installation.
 
 It found a good list and wrote to all of them. But five of the companies only had a phone number on their website. No email, no contact form, nothing. This is still very common in Germany, specially among small Handwerker businesses, and it is exactly the kind of task I tend to postpone for weeks.
 
@@ -52,7 +52,7 @@ The nice part of this design is that the second phase only changes the transport
 
 #### Teaching it how to behave on the phone
 
-The most interesting file in the repository is not the code, but the prompt. It is written in German, and it describes the call as if I was briefing an assistant: Herr López Mañas rents a flat in Munich, he wants to retrofit a Dusch-WC, his concealed cistern is a Geberit with a specific article number, and he would like to avoid replacing it. The agent has to find out four things: whether the company does this kind of installation, whether it works without changing the cistern, what is needed for the power supply, and roughly how much it costs and when there could be an appointment.
+The most interesting file in the repository is not the code, but the prompt. It is written in German, and it describes the call as if I was briefing an assistant: Herr López Mañas wants to retrofit a Dusch-WC, his concealed cistern is a Geberit with a specific article number, and he would like to avoid replacing it. The agent has to find out four things: whether the company does this kind of installation, whether it works without changing the cistern, what is needed for the power supply, and roughly how much it costs and when there could be an appointment.
 
 A few rules turned out to be important:
 
