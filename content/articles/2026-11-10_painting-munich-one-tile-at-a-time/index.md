@@ -26,7 +26,7 @@ images:
 
 A few weeks ago I saw [isometric.nyc](https://cannoneyed.com/projects/isometric-nyc) by Andy Coenen, a giant isometric map of New York where every block looks like it was painted for a city-builder game. You can zoom from the whole of Manhattan down to a single fire escape, and it never stops looking like a game. Shortly after, someone showed me Tiny València by [@13ug1mb](https://x.com/13ug1mb), the same idea applied to 112 km² of Valencia, with balconies, terracotta roofs and the Plaza Redonda perfectly recognisable.
 
-I live in Munich, and I have a soft spot for maps. So the obvious question was: how difficult would be to do the same for my city, with the tools that are available today to a single person on a weekday evening?
+I have a soft spot for maps. So the obvious question was: how difficult would be to do the same for my city, with the tools that are available today to a single person on a weekday evening?
 
 This article explains the whole process. I tried two completely different approaches, made one mistake that is worth explaining in detail, and ended up with a small pilot of the city centre that I am quite happy with. I built it together with Claude Code, which wrote most of the code while I was making decisions, looking at screenshots and paying the bills. It also includes how much it did cost, which is less than you probably think.
 
